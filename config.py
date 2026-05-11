@@ -1,0 +1,7 @@
+MODEL_NAME = "gpt-4.1-mini"
+
+NEWS_LIMIT = 5
+
+START_DATE = "2025-05-01"
+
+END_DATE = "2026-05-11"

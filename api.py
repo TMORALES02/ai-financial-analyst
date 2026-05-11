@@ -1,0 +1,1 @@
+FINNHUB_API_KEY = "d80ulmpr01qler4gag2gd80ulmpr01qler4gag30"
